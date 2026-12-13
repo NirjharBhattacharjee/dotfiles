@@ -16,7 +16,7 @@ Omarchy-style Hyprland desktop on Fedora, Catppuccin Mocha, square corners, JetB
 ## Install on a new machine
 
 ```bash
-git clone https://github.com/<you>/dotfiles ~/dotfiles
+git clone https://github.com/NirjharBhattacharjee/dotfiles ~/dotfiles
 cd ~/dotfiles
 ./setup.sh     # packages, Nerd Font, wallpaper, dark mode (needs sudo)
 ./install.sh   # symlinks; existing files go to ~/.dotfiles-backup/
